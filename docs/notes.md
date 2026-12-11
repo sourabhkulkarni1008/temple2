@@ -1,0 +1,15 @@
+# Repository Notes
+
+## Setup Summary
+
+- Remote `origin`: `https://github.com/sourabhkulkarni1008/temple2.git`
+- Default branch: `main`
+
+## Commit Conventions
+
+Use short, descriptive commit messages such as:
+
+- `feat:` for new files or functional additions
+- `docs:` for documentation updates
+- `chore:` for repository maintenance and configuration
+- `fix:` for corrections or bug fixes
