@@ -1,1 +1,9 @@
+# Sample Data Records for temple2
+project=temple2
+branch=main
+status=initialized
 
+# Sample Entries (id | label | category | state)
+1 | Starter Repository Setup | config | active
+2 | Documentation Guide | docs | active
+3 | Sample Dataset | data | active
