@@ -1,5 +1,10 @@
 # Changelog
 
+## Recent Updates
+
+- Added two new sample entries (`4` and `5`) to `data.txt`.
+- Added quick Git verification commands to `docs/notes.md`.
+
 ## Initial Setup
 
 - Connected local `temple2` repository to GitHub `origin/main`.

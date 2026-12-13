@@ -13,3 +13,11 @@ Use short, descriptive commit messages such as:
 - `docs:` for documentation updates
 - `chore:` for repository maintenance and configuration
 - `fix:` for corrections or bug fixes
+
+## Quick Verification
+
+```bash
+git remote -v
+git log --oneline -n 10
+git status
+```
