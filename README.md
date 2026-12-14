@@ -4,8 +4,10 @@ Starter repository connected to `https://github.com/sourabhkulkarni1008/temple2.
 
 ## Repository Contents
 
+- `.editorconfig` — Shared UTF-8 and indentation formatting rules.
 - `.gitignore` — Ignores OS metadata, editor settings, environment files, logs, and build artifacts.
-- `CHANGELOG.md` — Summary of repository setup milestones.
+- `CHANGELOG.md` — Summary of repository updates and setup milestones.
+- `CONTRIBUTING.md` — Workflow steps and commit message guidelines.
 - `data.txt` — Sample project metadata and entries.
 - `docs/notes.md` — Setup summary and commit message conventions.
 - `README.md` — Project overview and repository documentation.

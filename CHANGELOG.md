@@ -2,6 +2,9 @@
 
 ## Recent Updates
 
+- Added `.editorconfig` for consistent UTF-8 and whitespace formatting.
+- Added `CONTRIBUTING.md` with workflow steps and commit message guidelines.
+- Updated `README.md` to list `.editorconfig` and `CONTRIBUTING.md`.
 - Added two new sample entries (`4` and `5`) to `data.txt`.
 - Added quick Git verification commands to `docs/notes.md`.
 
