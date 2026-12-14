@@ -5,6 +5,8 @@ Starter repository connected to `https://github.com/sourabhkulkarni1008/temple2.
 ## Repository Contents
 
 - `.editorconfig` — Shared UTF-8 and indentation formatting rules.
+- `.gitattributes` — Cross-platform line-ending normalization rules.
+- `.github/PULL_REQUEST_TEMPLATE.md` — Checklist template for pull requests.
 - `.gitignore` — Ignores OS metadata, editor settings, environment files, logs, and build artifacts.
 - `CHANGELOG.md` — Summary of repository updates and setup milestones.
 - `CONTRIBUTING.md` — Workflow steps and commit message guidelines.

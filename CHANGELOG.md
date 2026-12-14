@@ -2,6 +2,11 @@
 
 ## Recent Updates
 
+- Added `.gitattributes` for LF line-ending normalization.
+- Added entry `6` to `data.txt`.
+- Added `.github/PULL_REQUEST_TEMPLATE.md`.
+- Added a branching note to `docs/notes.md`.
+- Updated `README.md` with `.gitattributes` and the PR template.
 - Added `.editorconfig` for consistent UTF-8 and whitespace formatting.
 - Added `CONTRIBUTING.md` with workflow steps and commit message guidelines.
 - Updated `README.md` to list `.editorconfig` and `CONTRIBUTING.md`.
