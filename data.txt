@@ -9,3 +9,4 @@ status=initialized
 3 | Sample Dataset | data | active
 4 | Changelog & Release Tracking | docs | active
 5 | Verification Commands | docs | active
+6 | Line Ending Normalization | config | active
