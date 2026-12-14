@@ -21,3 +21,7 @@ git remote -v
 git log --oneline -n 10
 git status
 ```
+
+## Branching
+
+For larger edits, work on a short-lived branch (for example `feat/topic` or `docs/topic`) and merge into `main` once reviewed.
