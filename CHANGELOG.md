@@ -2,6 +2,8 @@
 
 ## Recent Updates
 
+- Added entry `7` (`Pull Request Template`) to `data.txt`.
+- Added a syncing reminder section to `docs/notes.md`.
 - Added `.gitattributes` for LF line-ending normalization.
 - Added entry `6` to `data.txt`.
 - Added `.github/PULL_REQUEST_TEMPLATE.md`.
