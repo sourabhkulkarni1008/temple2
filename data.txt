@@ -12,3 +12,4 @@ status=initialized
 6 | Line Ending Normalization | config | active
 7 | Pull Request Template | workflow | active
 8 | Syncing Reminder | docs | active
+9 | Formatting Rules | config | active
