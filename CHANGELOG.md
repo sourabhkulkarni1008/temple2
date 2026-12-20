@@ -2,6 +2,8 @@
 
 ## Recent Updates
 
+- Added entries `8` and `9` to `data.txt`.
+- Added history check note to `docs/notes.md` and syncing section to `CONTRIBUTING.md`.
 - Added entry `7` (`Pull Request Template`) to `data.txt`.
 - Added a syncing reminder section to `docs/notes.md`.
 - Added `.gitattributes` for LF line-ending normalization.
